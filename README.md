@@ -2,7 +2,7 @@
 
 Do in-store displays and mailers really sell more soft drinks, or is it just the price cut?
 
-![Dashboard](dashboard.png)
+![Dashboard](images/dashboard.png)
 
 ## What I found
 
